@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="home-container">
+
+    <!-- LEFT: LOGIN -->
+    <div class="home-card">
+        <h3>For Registered Users</h3>
+
+        <a href="/patient/login"><button class="home-btn">Patient Login</button></a>
+        <a href="/doctor/login"><button class="home-btn">Doctor Login</button></a>
+        <a href="/admin/login"><button class="home-btn">Admin Login</button></a>
+    </div>
+
+    <!-- RIGHT: REGISTER -->
+    <div class="home-card">
+        <h3>For New Users</h3>
+
+        <a href="/patient/register"><button class="home-btn">Patient Registration</button></a>
+        <a href="/doctor/register"><button class="home-btn">Doctor Registration</button></a>
+    </div>
+
+</div>
+
+{% endblock %}

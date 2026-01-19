@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>LifeCare Doctor Update</h2>
+
+<form method="post">
+    First Name <input type="text" name="first_name" value="{{ doctor.first_name }}"><br>
+    Last Name <input type="text" name="last_name" value="{{ doctor.last_name }}"><br>
+    Date of Birth <input type="date" name="date_of_birth" value="{{ doctor.date_of_birth }}"><br>
+    Phone Number <input type="text" name="phone_number" value="{{ doctor.phone_number }}"><br>
+    Address <input type="text" name="address" value="{{ doctor.address }}"><br>
+    Speciality <input type="text" name="speciality" value="{{ doctor.speciality }}"><br><br>
+
+    <button type="submit">Update</button>
+</form>
+
+{% endblock %}

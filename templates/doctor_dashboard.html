@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Welcome Doctor</h2>
+
+<!-- ================= PENDING REQUESTS ================= -->
+<h3>Appointment Requests</h3>
+
+{% if pending_appointments %}
+<table border="1">
+    <tr>
+        <th>Patient</th>
+        <th>Appointment Date</th>
+        <th>Action</th>
+    </tr>
+    {% for a in pending_appointments %}
+    <tr>
+        <td>{{ a.patient_id }}</td>
+        <td>{{ a.appointment_date }}</td>
+        <td>
+            <a href="/doctor/appointment/approve/{{ a.id }}" class="approve">Approve</a>
+            <a href="/doctor/appointment/reject/{{ a.id }}" class="delete">Delete</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>No pending appointment requests.</p>
+{% endif %}
+
+<br><hr><br>
+
+<!-- ================= APPROVED APPOINTMENTS ================= -->
+<h3>Your Approved Appointments</h3>
+
+{% if approved_appointments %}
+<table border="1">
+    <tr>
+        <th>S.No</th>
+        <th>Appointment Date</th>
+    </tr>
+    {% for a in approved_appointments %}
+    <tr>
+        <td>{{ loop.index }}</td>
+        <td>{{ a.appointment_date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>No approved appointments yet.</p>
+{% endif %}
+
+
+<br>
+
+<a href="/doctor/update">
+    <button class="update-btn">Update Profile</button>
+</a>
+
+{% endblock %}

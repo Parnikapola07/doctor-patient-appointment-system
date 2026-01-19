@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Patient Registration Requests</h3>
+<table border="1">
+<tr>
+    <th>Name</th><th>DOB</th><th>Phone</th><th>Address</th><th>Action</th>
+</tr>
+{% for p in patients if not p.approved %}
+<tr>
+    <td>{{ p.first_name }} {{ p.last_name }}</td>
+    <td>{{ p.date_of_birth }}</td>
+    <td>{{ p.phone_number }}</td>
+    <td>{{ p.address }}</td>
+    <td>
+        <a href="/admin/approve/patient/{{ p.id }}">Approve</a>
+        <a href="/admin/delete/patient/{{ p.id }}">Delete</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+
+<h3>Doctor Registration Requests</h3>
+<table border="1">
+<tr>
+    <th>Name</th><th>Doctor ID</th><th>Speciality</th><th>Action</th>
+</tr>
+{% for d in doctors if not d.approved %}
+<tr>
+    <td>{{ d.first_name }} {{ d.last_name }}</td>
+    <td>{{ d.doctor_id }}</td>
+    <td>{{ d.speciality }}</td>
+    <td>
+        <a href="/admin/approve/doctor/{{ d.id }}">Approve</a>
+        <a href="/admin/delete/doctor/{{ d.id }}">Delete</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+
+{% endblock %}

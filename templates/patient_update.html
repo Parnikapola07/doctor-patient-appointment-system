@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>LifeCare Patient Update</h2>
+
+<form method="post">
+    First Name <input type="text" name="first_name" value="{{ patient.first_name }}"><br>
+    Last Name <input type="text" name="last_name" value="{{ patient.last_name }}"><br>
+    Date of Birth <input type="date" name="date_of_birth" value="{{ patient.date_of_birth }}"><br>
+    Address <input type="text" name="address" value="{{ patient.address }}"><br><br>
+
+    <button type="submit">Update</button>
+</form>
+
+{% endblock %}

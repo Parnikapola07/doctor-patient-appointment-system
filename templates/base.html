@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title if title else "LifeCare Health System" }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="header {{ header_mode if header_mode else 'center-header' }}">
+    
+    <h1>LifeCare Health System</h1>
+
+    {% if header_mode == "dashboard-header" %}
+        <a href="/logout">
+            <button class="logout-btn">Logout</button>
+        </a>
+    {% endif %}
+
+</div>
+
+<hr>
+
+{% block content %}{% endblock %}
+
+</body>
+</html>

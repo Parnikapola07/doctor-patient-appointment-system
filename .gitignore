@@ -1,0 +1,14 @@
+# Virtual environment
+myvenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database (optional but recommended)
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+

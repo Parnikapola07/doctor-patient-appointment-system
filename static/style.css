@@ -1,0 +1,233 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    color: #ffffff;
+
+    /* Space background like screenshots */
+    background: radial-gradient(circle at center, #0f2027, #000000);
+    background-attachment: fixed;
+}
+
+/* ===== HEADER ===== */
+h1 {
+    text-align: center;
+    font-weight: 500;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+h2, h3 {
+    text-align: center;
+    font-weight: 400;
+}
+
+/* ===== COMMON CONTAINER ===== */
+form, table, .box {
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 8px;
+    padding: 25px;
+    margin: 25px auto;
+    width: 420px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+/* ===== INPUTS ===== */
+input, select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #1f8ef1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #0f6fd6;
+}
+
+/* ===== LINKS ===== */
+a {
+    text-decoration: none;
+}
+
+a button {
+    margin-bottom: 10px;
+}
+
+/* ===== TABLES ===== */
+table {
+    width: 90%;
+    border-collapse: collapse;
+    color: white;
+}
+
+th, td {
+    padding: 8px 10px;
+    text-align: center;
+    font-size: 13px;
+}
+
+th {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== ACTION BUTTONS ===== */
+.approve {
+    background-color: #28a745;
+    padding: 5px 10px;
+    border-radius: 4px;
+    color: white;
+}
+
+.delete {
+    background-color: #dc3545;
+    padding: 5px 10px;
+    border-radius: 4px;
+    color: white;
+}
+
+.approve:hover {
+    background-color: #218838;
+}
+
+.delete:hover {
+    background-color: #c82333;
+}
+
+/* ===== STATUS TEXT ===== */
+.status-pending {
+    color: #ffc107;
+}
+
+.status-approved {
+    color: #28a745;
+}
+
+.status-rejected {
+    color: #dc3545;
+}
+
+/* ===== UPDATE PROFILE BUTTON ===== */
+.update-btn {
+    width: 200px;
+    margin: 20px auto;
+    display: block;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    form, table {
+        width: 90%;
+    }
+}
+
+.logout-btn {
+    background-color: #dc3545;
+    border-radius: 4px;
+    padding: 8px 16px;
+}
+
+.logout-btn:hover {
+    background-color: #c82333;
+}
+
+/* ===== HOME PAGE SPLIT LAYOUT ===== */
+.home-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+.home-card {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 30px;
+    width: 320px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+.home-card h3 {
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+/* ===== HOME PAGE BUTTONS ===== */
+.home-btn {
+    width: 220px;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* ===== HEADER MODES ===== */
+.header {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+/* Centered header (home, login, register) */
+.center-header {
+    justify-content: center;
+}
+
+/* Dashboard header */
+.dashboard-header {
+    justify-content: space-between;
+}
+
+/* Logout button */
+.logout-btn {
+    background-color: #dc3545;
+    padding: 8px 16px;
+    border-radius: 4px;
+    width: auto;
+}
+
+.logout-btn:hover {
+    background-color: #c82333;
+}
+ 
+
+/* ===== SMALL UPDATE PROFILE BUTTON ===== */
+.update-btn {
+    width: 160px;          /* smaller width */
+    padding: 8px 14px;
+    font-size: 14px;
+    margin: 25px auto;
+    display: block;
+    background-color: #1f8ef1;
+    border-radius: 4px;
+}
+
+.update-btn:hover {
+    background-color: #0f6fd6;
+}

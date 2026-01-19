@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>LifeCare Patient Registration</h2>
+
+<form method="post">
+    First Name* <input type="text" name="first_name" required><br>
+    Last Name* <input type="text" name="last_name" required><br>
+    Date of Birth* <input type="date" name="date_of_birth" required><br>
+    Phone Number* <input type="text" name="phone_number" required><br>
+    Address* <input type="text" name="address" required><br>
+    Password for Login* <input type="password" name="password" required><br><br>
+
+    <button type="submit">Register</button>
+</form>
+
+{% endblock %}

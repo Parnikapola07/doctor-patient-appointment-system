@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Welcome Patient</h2>
+
+<h3>Schedule an Appointment</h3>
+<form method="post">
+    Choose Doctor:
+    <select name="doctor_id">
+        {% for d in doctors %}
+        <option value="{{ d.id }}">{{ d.first_name }} {{ d.last_name }} - {{ d.speciality }}</option>
+        {% endfor %}
+    </select><br>
+
+    Choose Appointment Date:
+    <input type="date" name="appointment_date" required><br><br>
+
+    <button type="submit">Submit Appointment Request</button>
+</form>
+
+<h3>Your Appointments</h3>
+<table border="1">
+<tr>
+    <th>Date</th><th>Status</th>
+</tr>
+{% for a in appointments %}
+<tr>
+    <td>{{ a.appointment_date }}</td>
+    <td>
+        {% if a.status == "Pending" %}
+            Pending Doctor Approval
+        {% elif a.status == "Approved" %}
+            Appointment Confirmed
+        {% else %}
+            Rejected
+        {% endif %}
+    </td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/patient/update">
+    <button class="update-btn">Update Profile</button>
+</a>
+{% endblock %}
